@@ -1,0 +1,133 @@
+
+:root {
+
+  --brand-ink: #132238;
+  --brand-blue: #1d4ed8;
+  --brand-teal: #0f766e;
+  --brand-soft: #eef7ff;
+  --brand-line: #d6e4f0;
+}
+
+body {
+  color: var(--brand-ink);
+  background: #ffffff;
+  line-height: 1.5;
+}
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid var(--brand-line);
+}
+
+.brand-link {
+  color: var(--brand-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+}
+
+.hero-section {
+  background:
+    radial-gradient(circle at top left, rgba(29, 78, 216, 0.14), transparent 32rem),
+    linear-gradient(135deg, #f8fbff 0%, var(--brand-soft) 100%);
+    padding: 40px 60px;
+}
+
+.hero-media img,
+.proof-media img {
+  border: 1px solid black;
+  width: 100%;
+  max-height: 360px;
+  border-radius: 1.5rem;
+  object-fit: cover;
+}
+
+.eyebrow {
+  color: var(--brand-teal);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.service-number {
+  color: var(--brand-blue);
+  font-weight: 800;
+}
+
+.service-item,
+.client-card,
+.contact-form {
+  border: 1px solid var(--brand-line);
+  border-radius: 1rem;
+  background: #ffffff;
+}
+
+.client-card {
+  min-height: 96px;
+}
+
+.client-card img {
+  max-width: 132px;
+}
+
+.proof-section,
+.contact-section {
+  background: #f8fbff;
+}
+
+.site-footer {
+  background: var(--brand-ink);
+  color: #ffffff;
+ padding: 10px 12px;
+}
+
+.navbar-collapse {
+  padding: 10px;
+}
+
+.services-section {
+  padding: 4rem 1rem;
+}
+
+.service-item {
+ height: 100%;
+  display: flex;
+   flex-direction: column;
+   padding: 10px 15px;
+}
+
+.proof-section {
+  padding: 4rem 1rem;
+}
+
+.clients-section {
+  padding: 4rem 1rem;
+}
+
+.contact-form {
+  padding: 10px 20px;
+  margin: 0;
+}
+
+.message-button {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+}
+
+.northstar {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
