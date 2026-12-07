@@ -13,7 +13,7 @@
      the child selector uses '>'
 
 ## 5. Which selector changes the page on hover?
-      .lesson-link:hover
+      .lesson-link:hove
 
 ## 6. Which selector changes the page on focus?
       .lesson-link:focus
